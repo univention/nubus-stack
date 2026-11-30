@@ -35,7 +35,6 @@ helm uninstall nubus
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://artifacts.software-univention.de/nubus/charts | nubusGuardian(guardian) | 1.1.0 |
 | oci://artifacts.software-univention.de/nubus/charts | keycloak(keycloak) | 26.8.2-nubus2 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusKeycloakBootstrap(keycloak-bootstrap) | 26.8.2-nubus2 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusKeycloakExtensions(keycloak-extensions) | 0.24.22 |
@@ -43,6 +42,7 @@ helm uninstall nubus
 | oci://artifacts.software-univention.de/nubus/charts | nubusLdapServer(ldap-server) | 0.49.6 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusLicenseImport(license-import) | 0.8.20 |
 | oci://artifacts.software-univention.de/nubus/charts | nubus-common | 0.30.1 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusGuardian(nubus-guardian) | 0.58.0-nubus1 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusPortalConsumer(portal-consumer) | 0.98.1 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusPortalFrontend(portal-frontend) | 0.98.1 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusPortalServer(portal-server) | 0.98.1 |

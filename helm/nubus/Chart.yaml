@@ -11,10 +11,10 @@ dependencies:
     version: "0.30.1"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
 
-  - name: "guardian"
+  - name: "nubus-guardian"
     alias: "nubusGuardian"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "1.1.0"
+    version: "0.58.0-nubus1"
     condition: "nubusGuardian.enabled"
 
   - name: "license-import"
