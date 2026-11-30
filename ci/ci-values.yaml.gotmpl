@@ -60,6 +60,7 @@ nubusStackDataUms:
     portalFqdn: "{{ .Values.reviewPrefix }}.{{ dig "subDomainSuffix" "portal" "portal" .Values }}.{{ .Values.reviewBaseDomain }}"
   templateContext:
     twofaSelfServiceActivated: true
+    passkeyRegistrationActivated: true
 
 # enable the optional 2fa self-service in CI
 nubusTwofaHelpdesk:
@@ -186,3 +187,5 @@ nubusKeycloakBootstrap:
       ldapMappers:
         description:
             alwaysReadFromLdap: true
+      passkeys:
+        enabled: true
