@@ -16,13 +16,13 @@ dependencies:
   version: 0.49.6
 - name: portal-frontend
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.1
+  version: 0.98.2
 - name: portal-consumer
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.1
+  version: 0.98.2
 - name: portal-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.1
+  version: 0.98.2
 - name: selfservice-consumer
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.21.9
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:38a19171eff21981a2c38ed49a7f364b7c8c7578d778bb1b91d00b6e0d4f6381
-generated: "2026-11-30T19:11:30.159259152Z"
+digest: sha256:478245d25e173e175292e0cd37f2166c7c0955a2e8dd0bf2d232254fc2e94b1f
+generated: "2026-12-01T12:46:57.805095549+01:00"

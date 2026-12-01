@@ -79,7 +79,7 @@ global:
         registry: "artifacts.software-univention.de"
         repository: "nubus/images/portal-extension"
         imagePullPolicy: "IfNotPresent"
-        tag: "0.98.1@sha256:fdfc5f068020c0997e2ef0b29a5c73c5d2442918d52dcac7665e8a1cdb2e7ec1"
+        tag: "0.98.2@sha256:fdfc5f068020c0997e2ef0b29a5c73c5d2442918d52dcac7665e8a1cdb2e7ec1"
     - name: "2fa-helpdesk"
       image:
         registry: "artifacts.software-univention.de"
