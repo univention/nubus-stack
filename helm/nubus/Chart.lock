@@ -34,10 +34,10 @@ dependencies:
   version: 2.2.14
 - name: keycloak
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 26.8.2-nubus2
+  version: 26.8.2-nubus3
 - name: keycloak-bootstrap
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 26.8.2-nubus2
+  version: 26.8.2-nubus3
 - name: keycloak-extensions
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.24.22
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:3ee41c9655ea3fe312df7f198c9e249becc3cc94b7124d61d1168486a3a6d39d
-generated: "2026-12-02T03:29:22.916533077Z"
+digest: sha256:72301a8b84eb4a10aa07106cfc066612c67dac9fca2204b3c17ba44ea2c5cbfc
+generated: "2026-12-02T13:08:14.615740933+01:00"
