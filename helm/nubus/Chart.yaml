@@ -14,7 +14,7 @@ dependencies:
   - name: "nubus-guardian"
     alias: "nubusGuardian"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.58.0-nubus1"
+    version: "0.58.0-nubus2"
     condition: "nubusGuardian.enabled"
 
   - name: "license-import"
@@ -110,7 +110,7 @@ dependencies:
   - name: "udm-rest-api"
     alias: "nubusUdmRestApi"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.47.0"
+    version: "0.47.1"
     condition: "nubusUdmRestApi.enabled"
 
   # umc related chart(s)

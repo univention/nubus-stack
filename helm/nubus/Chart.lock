@@ -4,7 +4,7 @@ dependencies:
   version: 0.30.1
 - name: nubus-guardian
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.58.0-nubus1
+  version: 0.58.0-nubus2
 - name: license-import
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.8.20
@@ -49,7 +49,7 @@ dependencies:
   version: 0.17.6
 - name: udm-rest-api
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.47.0
+  version: 0.47.1
 - name: umc-gateway
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.62.4
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:478245d25e173e175292e0cd37f2166c7c0955a2e8dd0bf2d232254fc2e94b1f
-generated: "2026-12-01T12:46:57.805095549+01:00"
+digest: sha256:3ee41c9655ea3fe312df7f198c9e249becc3cc94b7124d61d1168486a3a6d39d
+generated: "2026-12-02T03:29:22.916533077Z"
