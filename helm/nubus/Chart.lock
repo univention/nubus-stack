@@ -10,10 +10,10 @@ dependencies:
   version: 0.8.21
 - name: ldap-notifier
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.49.9
+  version: 0.49.11
 - name: ldap-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.49.9
+  version: 0.49.11
 - name: portal-frontend
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.98.4
@@ -58,12 +58,12 @@ dependencies:
   version: 0.62.6
 - name: scim-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.55.14
+  version: 0.55.15
 - name: postgresql
   repository: oci://docker.io/bitnamicharts
   version: 12.12.10
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:fa7d75cf1852e33f5b9b8e29ff9fe16ebf2ea24330e059c7397380825a9547fd
-generated: "2026-12-03T10:40:12.233111237Z"
+digest: sha256:729de00238b46e9bd9fdeeba1badc21bcab1d61cf62d546add32bf6b61acac8a
+generated: "2026-12-07T11:56:50.839568326Z"
