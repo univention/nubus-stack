@@ -27,13 +27,13 @@ dependencies:
   - name: "ldap-notifier"
     alias: "nubusLdapNotifier"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.49.11"
+    version: "0.49.12"
     condition: "nubusLdapNotifier.enabled"
 
   - name: "ldap-server"
     alias: "nubusLdapServer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.49.11"
+    version: "0.49.12"
     condition: "nubusLdapServer.enabled"
 
   # portal related chart(s)
@@ -117,13 +117,13 @@ dependencies:
   - name: "umc-gateway"
     alias: "nubusUmcGateway"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.62.6"
+    version: "0.62.7"
     condition: "nubusUmcGateway.enabled"
 
   - name: "umc-server"
     alias: "nubusUmcServer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.62.6"
+    version: "0.62.7"
     condition: "nubusUmcServer.enabled"
 
   # scim-server related chart(s)
