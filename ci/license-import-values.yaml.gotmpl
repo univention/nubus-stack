@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 Univention GmbH
+
+# Imports a license which differs from the default "UCS Core Edition" license
+# that the bootstrap creates. The e2e test `license_import` compares this license
+# with the license object in LDAP. A failing license-import job
+# leaves only the default license behind.
+#
+# The license is a signed test license and is not committed. It is read from the
+# file given by the environment variable NUBUS_TEST_LICENSE (LDIF of the license,
+# CI/CD variable of this project, type "File", so the variable holds the path of
+# a file which GitLab creates for each job). Test licenses expire, so the
+# variable has to be renewed in time. Without the variable, deactivate the import with
+# `--state-values-set toggles.licenseImport=false`.
+---
+nubusLicenseImport:
+  enabled: true
+  license: |
+    {{- readFile (requiredEnv "NUBUS_TEST_LICENSE") | trim | nindent 4 }}

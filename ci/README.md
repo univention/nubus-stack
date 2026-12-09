@@ -53,6 +53,8 @@ The helm level values files configure the Nubus helm chart for different scenari
 (optional, activate with `--state-values-set toggles.nextcloudEnabled=true`)
 - ./loadtest-values.yaml.gotmpl
 (optional, activate with `--state-values-set toggles.loadTest=true`)
+- ./license-import-values.yaml.gotmpl
+(active by default, deactivate with `--state-values-set toggles.licenseImport=false`; supplies a non-default license for the e2e test `license_import`; requires the environment variable `NUBUS_TEST_LICENSE` holding the path of a file with the LDIF of a valid test license, as GitLab provides for CI/CD variables of type "File")
 -
 
 

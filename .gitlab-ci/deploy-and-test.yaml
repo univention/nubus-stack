@@ -337,6 +337,9 @@ scim-e2e-test:
     WAIT_SECS: "300"
     PYTEST_EXTRA_FLAGS: ""
     MAX_FAILURES: "10"
+    # Every deployment in this pipeline imports a license (toggle "licenseImport"),
+    # so the test "license_import" must fail instead of skip if the import is missing.
+    LICENSE_IMPORT_REQUIRED: "true"
   script:
     - pushd /e2e
     - >

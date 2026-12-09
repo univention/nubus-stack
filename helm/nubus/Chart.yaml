@@ -20,7 +20,7 @@ dependencies:
   - name: "license-import"
     alias: "nubusLicenseImport"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.8.21"
+    version: "0.8.22"
     condition: "nubusLicenseImport.enabled"
 
   # ldap-server related chart(s)

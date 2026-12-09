@@ -74,6 +74,9 @@ releases:
       {{- if .Values.toggles.malwareScan }}
       - ./malware-scan-values.yaml.gotmpl
       {{- end }}
+      {{- if .Values.toggles.licenseImport }}
+      - ./license-import-values.yaml.gotmpl
+      {{- end }}
       {{- if .Values.releases.nubus.extraValues }}
       {{ .Values.releases.nubus.extraValues | toYaml | nindent 6 }}
       {{- end }}

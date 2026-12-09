@@ -7,7 +7,7 @@ dependencies:
   version: 0.58.0-nubus2
 - name: license-import
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.8.21
+  version: 0.8.22
 - name: ldap-notifier
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.49.13
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:3c2275158ccc605c6720753004421430addc2d80dc6ea363e2e8c41c01c7161b
-generated: "2026-12-15T03:28:33.481716654Z"
+digest: sha256:bbbe7e62ac51fbf60a0036a8393daceb8aef63d095a7b9673e9471b725352910
+generated: "2026-12-15T12:00:13.736549041+01:00"
