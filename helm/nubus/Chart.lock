@@ -10,19 +10,19 @@ dependencies:
   version: 0.8.21
 - name: ldap-notifier
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.49.12
+  version: 0.49.13
 - name: ldap-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.49.12
+  version: 0.49.13
 - name: portal-frontend
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.4
+  version: 0.98.5
 - name: portal-consumer
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.4
+  version: 0.98.5
 - name: portal-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.98.4
+  version: 0.98.5
 - name: selfservice-consumer
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.21.11
@@ -40,22 +40,22 @@ dependencies:
   version: 26.8.2-nubus4
 - name: keycloak-extensions
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.24.24
+  version: 0.24.25
 - name: stack-data-ums
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.108.2
+  version: 0.108.3
 - name: twofa-helpdesk
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.17.7
+  version: 0.17.8
 - name: udm-rest-api
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.47.2
 - name: umc-gateway
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.62.7
+  version: 0.62.8
 - name: umc-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.62.7
+  version: 0.62.8
 - name: scim-server
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.55.15
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:140cd82940ab1cc3ff170b930f07ece01c849a6400617d76f92bb076dbb3e5a6
-generated: "2026-12-08T08:57:14.950414102Z"
+digest: sha256:43b42e6c63e8e8a2f9e495e0644cad13f69aed5d3f3c8945978207b377590819
+generated: "2026-12-13T03:27:36.819339771Z"
