@@ -28,10 +28,10 @@ dependencies:
   version: 0.21.11
 - name: provisioning
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 2.2.15
+  version: 2.2.16
 - name: udm-listener
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 2.2.15
+  version: 2.2.16
 - name: keycloak
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 26.8.2-nubus4
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:bbbe7e62ac51fbf60a0036a8393daceb8aef63d095a7b9673e9471b725352910
-generated: "2026-12-15T12:00:13.736549041+01:00"
+digest: sha256:b196273409ef0d1f46a7094254172da6bb93fefd043463881e8e59e82ea741e5
+generated: "2026-12-16T17:33:06.031290312Z"
