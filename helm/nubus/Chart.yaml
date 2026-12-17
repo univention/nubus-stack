@@ -27,32 +27,32 @@ dependencies:
   - name: "ldap-notifier"
     alias: "nubusLdapNotifier"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.49.13"
+    version: "0.49.14"
     condition: "nubusLdapNotifier.enabled"
 
   - name: "ldap-server"
     alias: "nubusLdapServer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.49.13"
+    version: "0.49.14"
     condition: "nubusLdapServer.enabled"
 
   # portal related chart(s)
   - name: "portal-frontend"
     alias: "nubusPortalFrontend"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.98.6"
+    version: "0.99.0"
     condition: "nubusPortalFrontend.enabled"
 
   - name: "portal-consumer"
     alias: "nubusPortalConsumer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.98.6"
+    version: "0.99.0"
     condition: "nubusPortalConsumer.enabled"
 
   - name: "portal-server"
     alias: "nubusPortalServer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.98.6"
+    version: "0.99.0"
     condition: "nubusPortalServer.enabled"
 
   # selfservice related chart(s)
@@ -91,7 +91,7 @@ dependencies:
   - name: "keycloak-extensions"
     alias: "nubusKeycloakExtensions"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.24.26"
+    version: "0.25.0"
     condition: "nubusKeycloakExtensions.enabled"
 
   - name: "stack-data-ums"
