@@ -37,24 +37,24 @@ helm uninstall nubus
 |------------|------|---------|
 | oci://artifacts.software-univention.de/nubus/charts | keycloak(keycloak) | 26.8.3-nubus3 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusKeycloakBootstrap(keycloak-bootstrap) | 26.8.3-nubus3 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusKeycloakExtensions(keycloak-extensions) | 0.25.2 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusLdapNotifier(ldap-notifier) | 0.49.16 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusLdapServer(ldap-server) | 0.49.16 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusLicenseImport(license-import) | 0.8.24 |
-| oci://artifacts.software-univention.de/nubus/charts | nubus-common | 0.30.4 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusKeycloakExtensions(keycloak-extensions) | 0.25.3 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusLdapNotifier(ldap-notifier) | 0.49.17 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusLdapServer(ldap-server) | 0.49.17 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusLicenseImport(license-import) | 0.8.25 |
+| oci://artifacts.software-univention.de/nubus/charts | nubus-common | 0.30.5 |
 | oci://artifacts.software-univention.de/nubus/charts | nubusGuardian(nubus-guardian) | 0.58.0-nubus2 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusPortalConsumer(portal-consumer) | 0.99.3 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusPortalFrontend(portal-frontend) | 0.99.3 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusPortalServer(portal-server) | 0.99.3 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusProvisioning(provisioning) | 2.2.18 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusScimServer(scim-server) | 0.55.17 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusSelfServiceConsumer(selfservice-consumer) | 0.21.13 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusStackDataUms(stack-data-ums) | 0.108.5 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusTwofaHelpdesk(twofa-helpdesk) | 0.17.10 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusUdmListener(udm-listener) | 2.2.18 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusUdmRestApi(udm-rest-api) | 0.47.4 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusUmcGateway(umc-gateway) | 0.62.10 |
-| oci://artifacts.software-univention.de/nubus/charts | nubusUmcServer(umc-server) | 0.62.10 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusPortalConsumer(portal-consumer) | 0.99.4 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusPortalFrontend(portal-frontend) | 0.99.4 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusPortalServer(portal-server) | 0.99.4 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusProvisioning(provisioning) | 2.2.20 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusScimServer(scim-server) | 0.55.18 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusSelfServiceConsumer(selfservice-consumer) | 0.21.14 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusStackDataUms(stack-data-ums) | 0.108.6 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusTwofaHelpdesk(twofa-helpdesk) | 0.17.13 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusUdmListener(udm-listener) | 2.2.20 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusUdmRestApi(udm-rest-api) | 0.47.5 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusUmcGateway(umc-gateway) | 0.62.12 |
+| oci://artifacts.software-univention.de/nubus/charts | nubusUmcServer(umc-server) | 0.62.12 |
 | oci://docker.io/bitnamicharts | minio | 14.7.0 |
 | oci://docker.io/bitnamicharts | postgresql | ^12.x.x |
 
@@ -312,7 +312,7 @@ true
       "imagePullPolicy": "IfNotPresent",
       "registry": "artifacts.software-univention.de",
       "repository": "nubus/images/portal-extension",
-      "tag": "0.99.3@sha256:16a23bfddb7addcf4569bf8a9f45d107e7efc9971209dbb95fc3b51a80c87b33"
+      "tag": "0.99.4@sha256:306ecf9c3b169691952454a50bdefc724ed4b7b5ffd8ded49090c7eb1194c6ce"
     },
     "name": "portal"
   },
@@ -321,7 +321,7 @@ true
       "imagePullPolicy": "IfNotPresent",
       "registry": "artifacts.software-univention.de",
       "repository": "nubus/images/twofa-helpdesk-extensions",
-      "tag": "0.17.10@sha256:19ae8b7672b79a1c2e69342111a17d229986ee2d5294ab2c385bce34b30d21f4"
+      "tag": "0.17.13@sha256:23dc06c99dbc3f432674cd2afa37651c8c4515634ee61af7b1cad0ed5a67672f"
     },
     "name": "2fa-helpdesk"
   }

@@ -79,13 +79,13 @@ global:
         registry: "artifacts.software-univention.de"
         repository: "nubus/images/portal-extension"
         imagePullPolicy: "IfNotPresent"
-        tag: "0.99.3@sha256:16a23bfddb7addcf4569bf8a9f45d107e7efc9971209dbb95fc3b51a80c87b33"
+        tag: "0.99.4@sha256:306ecf9c3b169691952454a50bdefc724ed4b7b5ffd8ded49090c7eb1194c6ce"
     - name: "2fa-helpdesk"
       image:
         registry: "artifacts.software-univention.de"
         repository: "nubus/images/twofa-helpdesk-extensions"
         imagePullPolicy: "IfNotPresent"
-        tag: "0.17.10@sha256:19ae8b7672b79a1c2e69342111a17d229986ee2d5294ab2c385bce34b30d21f4"
+        tag: "0.17.13@sha256:23dc06c99dbc3f432674cd2afa37651c8c4515634ee61af7b1cad0ed5a67672f"
 
 # -- Additional custom annotations to add to all objects deployed directly by the umbrella chart.
 additionalAnnotations: {}
