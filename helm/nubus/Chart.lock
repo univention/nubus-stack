@@ -43,7 +43,7 @@ dependencies:
   version: 0.26.0
 - name: stack-data-ums
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.108.6
+  version: 0.109.0
 - name: twofa-helpdesk
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.17.13
@@ -65,5 +65,5 @@ dependencies:
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:43b6d841b192d206ba7519b9abee8d4f80482fe890958bc91a6ddfe3d543710c
-generated: "2026-12-29T13:37:13.693253917Z"
+digest: sha256:179ec4bad199061ab9ef1c3b2ddbaf07daeaeb4c8a6393f94f970d77a1585a90
+generated: "2026-12-29T17:30:08.480698815Z"
