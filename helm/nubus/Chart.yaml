@@ -79,19 +79,19 @@ dependencies:
   - name: "keycloak"
     alias: "keycloak"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "26.8.3-nubus3"
+    version: "26.8.4-nubus1"
     condition: "keycloak.enabled"
 
   - name: "keycloak-bootstrap"
     alias: "nubusKeycloakBootstrap"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "26.8.3-nubus3"
+    version: "26.8.4-nubus1"
     condition: "nubusKeycloakBootstrap.enabled"
 
   - name: "keycloak-extensions"
     alias: "nubusKeycloakExtensions"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.25.3"
+    version: "0.26.0"
     condition: "nubusKeycloakExtensions.enabled"
 
   - name: "stack-data-ums"
@@ -130,7 +130,7 @@ dependencies:
   - name: "scim-server"
     alias: "nubusScimServer"
     repository: "oci://artifacts.software-univention.de/nubus/charts"
-    version: "0.55.18"
+    version: "0.56.0"
     condition: "nubusScimServer.enabled"
 
   # Optionally bundled external dependencies

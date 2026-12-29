@@ -34,13 +34,13 @@ dependencies:
   version: 2.2.20
 - name: keycloak
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 26.8.3-nubus3
+  version: 26.8.4-nubus1
 - name: keycloak-bootstrap
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 26.8.3-nubus3
+  version: 26.8.4-nubus1
 - name: keycloak-extensions
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.25.3
+  version: 0.26.0
 - name: stack-data-ums
   repository: oci://artifacts.software-univention.de/nubus/charts
   version: 0.108.6
@@ -58,12 +58,12 @@ dependencies:
   version: 0.62.12
 - name: scim-server
   repository: oci://artifacts.software-univention.de/nubus/charts
-  version: 0.55.18
+  version: 0.56.0
 - name: postgresql
   repository: oci://docker.io/bitnamicharts
   version: 12.12.10
 - name: minio
   repository: oci://docker.io/bitnamicharts
   version: 14.7.0
-digest: sha256:768c0f2d03530d4c19b00d09c26db777877343fe1db4b1137682ef6e0854e1f2
-generated: "2026-12-24T12:18:19.574619537Z"
+digest: sha256:43b6d841b192d206ba7519b9abee8d4f80482fe890958bc91a6ddfe3d543710c
+generated: "2026-12-29T13:37:13.693253917Z"
